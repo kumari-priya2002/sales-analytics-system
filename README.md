@@ -178,9 +178,4 @@ The generated report includes consolidated summaries, analytical trends, perform
 This project successfully fulfills the objectives of Assignment Module 3 by implementing a complete sales analytics pipeline using Python.
 It demonstrates effective handling of data quality issues, structured analytical logic, external API usage, and professional report generation.
 
-The project clearly reflects the skills and understanding expected at the Module Developed by Komal Kaur Ladhar as an academic project.
-3 level and is suitable for academic evaluation and practical demonstration.
-
-
-Developed by Komal Kaur  as an academic project.
 
